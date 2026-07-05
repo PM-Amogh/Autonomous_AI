@@ -4,6 +4,8 @@
 
 A fully autonomous, offline AI assistant that runs entirely on your local machine with no internet dependency (after initial setup). Features voice interaction, multi-device sync, cybersecurity tools, advanced mathematics, agent deployment, and complete system control.
 
+NOTE : This project is still under development
+
 ## 🌟 Features
 
 ### Core Capabilities
