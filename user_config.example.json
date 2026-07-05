@@ -1,0 +1,58 @@
+# EXAMPLE USER CONFIGURATION
+# Copy this file to user_config.json and customize your settings
+
+{
+    "user_preferences": {
+        "name": "User",
+        "language": "en",
+        "wake_words": ["hey assistant", "hey ai"],
+        "voice_speed": 1.0,
+        "temperature": 0.7
+    },
+    
+    "github": {
+        "username": "your-github-username",
+        "token": "your-personal-access-token-optional",
+        "auto_sync": false
+    },
+    
+    "projects": {
+        "workspace_paths": [
+            "C:\\Users\\YourName\\Projects",
+            "C:\\Users\\YourName\\Code"
+        ],
+        "auto_track": true
+    },
+    
+    "security": {
+        "enable_ids": true,
+        "enable_port_scan": true,
+        "trusted_ips": [],
+        "scan_interval": 30
+    },
+    
+    "device_sync": {
+        "enable": true,
+        "auto_switch": true,
+        "authorized_devices": []
+    },
+    
+    "automation": {
+        "allow_system_shutdown": false,
+        "allow_process_kill": true,
+        "allow_file_delete": true,
+        "require_confirmation": true
+    },
+    
+    "agents": {
+        "max_concurrent": 3,
+        "auto_deploy": false,
+        "agent_timeout": 300
+    },
+    
+    "osint": {
+        "enable_flight_tracking": true,
+        "enable_business_search": true,
+        "cache_duration": 3600
+    }
+}

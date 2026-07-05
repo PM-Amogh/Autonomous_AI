@@ -1,0 +1,57 @@
+# Core AI and ML
+torch>=2.0.0
+transformers>=4.35.0
+sentence-transformers>=2.2.0
+openai-whisper>=20231117
+sympy>=1.12
+
+# Vector database and embeddings
+chromadb>=0.4.0
+faiss-cpu>=1.7.4
+
+# Voice
+pyaudio>=0.2.13
+pyttsx3>=2.90
+
+# Network and security
+scapy>=2.5.0
+python-nmap>=0.7.1
+cryptography>=41.0.0
+
+# 3D Visualization
+plotly>=5.17.0
+kaleido>=0.2.1
+
+# System automation
+pyautogui>=0.9.54
+psutil>=5.9.6
+pywin32>=306; sys_platform == 'win32'
+watchdog>=3.0.0
+
+# Web and OSINT
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+python-whois>=0.8.0
+
+# Math and scientific
+numpy>=1.24.0
+scipy>=1.11.0
+matplotlib>=3.8.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Web UI
+flask>=3.0.0
+flask-socketio>=5.3.0
+python-socketio>=5.10.0
+
+# Task Scheduling
+schedule>=1.2.0
+
+# Quantization (optional but recommended for low VRAM)
+bitsandbytes>=0.41.0
+accelerate>=0.24.0
+optimum>=1.14.0
+auto-gptq>=0.5.0
